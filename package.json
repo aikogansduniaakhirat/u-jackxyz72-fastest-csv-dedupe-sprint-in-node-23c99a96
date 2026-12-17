@@ -1,0 +1,9 @@
+{
+  "name": "fastest-csv-dedupe-sprint",
+  "private": true,
+  "type": "module",
+  "description": "Writes one short Node program that deduplicates CSV rows by whole line, keeping first occurrence and original order.",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
